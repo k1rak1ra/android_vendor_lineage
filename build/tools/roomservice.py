@@ -45,7 +45,7 @@ except IndexError:
 
 if not depsonly:
     print(
-        f'Device {device} not found. Attempting to retrieve device repository from Layla's Github (http://github.com/k1rak1ra).'
+        f'Device {device} not found. Attempting to retrieve device repository from Layla\'s Github (http://github.com/k1rak1ra).'
     )
 
 repositories = []
